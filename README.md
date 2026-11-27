@@ -8,8 +8,10 @@ Ad-hoc stream processing in Python often fails to handle out-of-order events cor
 
 ## Installation
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```bash
-pip install stream-processor-lite
+pip install "git+https://github.com/Trysac/u907-stream-processor-lite"
 ```
 
 ## Usage
