@@ -41,7 +41,7 @@ print(read_output("out"))
 - **Utilities**: `batch_compute()` for testing logic offline; `read_output()` for inspecting commit results.
 - **Errors**: Raises `StreamError` with codes: `invalid_window`, `bad_event`, `line_too_long`, `state_too_large`, or `corrupt_checkpoint`.
 
-## Why not <best-known alternative>
+## Why not an existing alternative?
 
 Existing solutions like Flink or Bytewax require complex cluster orchestration or JVM runtimes. `stream-processor-lite` is designed for single-process environments where operational simplicity is paramount, offering a verifiable atomic commit protocol that guarantees exactly-once results without external dependencies.
 
